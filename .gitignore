@@ -27,3 +27,4 @@ dist-ssr
 #env files
 .env
 Backend/serviceAccountKey.json
+Backend/my-maps-project-154d6-firebase-adminsdk-fbsvc-862737e7c0.json
