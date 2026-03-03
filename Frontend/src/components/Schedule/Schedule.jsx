@@ -3,7 +3,7 @@ import axios from "axios";
 import { useSearchParams } from "react-router-dom"; // --- NEW ---: Import useSearchParams
 import { AppContext } from "../../context/AppContext";
 
-const base_URL = "http://localhost:8000";
+const base_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
 
 export default function Schedule() {
   const { Dark } = useContext(AppContext);

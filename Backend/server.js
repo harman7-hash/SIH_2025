@@ -87,7 +87,7 @@ app.get('/api/directions', async (req, res) => {
         origin,
         destination,
         mode: 'driving',
-        key: import.meta.VITE_API_KEY, // Yeh key .env file se aayegi
+        key: process.env.VITE_API_KEY, // Yeh key .env file se aayegi
       },
       timeout: 2000,
     });
